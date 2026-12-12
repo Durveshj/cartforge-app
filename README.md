@@ -13,7 +13,7 @@ AAAA@
 All data (cart, orders, catalog additions, session) is kept in the browser via React Context + `localStorage`. There is no server, API, or database — refreshing keeps your data, but it never leaves your machine.
 
 ## Getting started
-
+jhsbdjsdfusdf
 ```bash
 npm install
 npm start
